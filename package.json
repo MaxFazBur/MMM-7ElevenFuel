@@ -1,0 +1,8 @@
+{
+  "name": "MMM-7ElevenFuel",
+  "version": "1.0.0",
+  "description": "MagicMirror module showing cheapest 7-Eleven fuel prices in VIC via ProjectZeroThree",
+  "main": "MMM-7ElevenFuel.js",
+  "author": "Custom",
+  "license": "MIT"
+}

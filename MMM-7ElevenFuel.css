@@ -1,0 +1,29 @@
+.MMM-7ElevenFuel table {
+    width: 100%;
+}
+
+.MMM-7ElevenFuel .fuel-type {
+    padding-right: 10px;
+    color: #00aaff;
+    font-weight: bold;
+    width: 60px;
+}
+
+.MMM-7ElevenFuel .fuel-price {
+    padding-right: 4px;
+    text-align: right;
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #00ff88;
+    width: 55px;
+}
+
+.MMM-7ElevenFuel .fuel-unit {
+    padding-right: 12px;
+    font-size: 0.75em;
+}
+
+.MMM-7ElevenFuel .fuel-station {
+    font-size: 0.8em;
+    text-align: left;
+}
